@@ -221,8 +221,7 @@ artifacts:
       Only after BOTH return positive numbers, proceed to invoke
       the verification skill below.
 
-      Use the Skill tool to invoke **openspec-verify-change** (the
-      `/opsx:verify` slash command is its user-facing equivalent).
+      Use the Skill tool to invoke **openspec-verify-change**.
 
       IMPORTANT timing note:
       - Unlike other artifacts, verify.md is produced AFTER the apply
@@ -556,7 +555,7 @@ apply:
     5. **Archive (sync spec delta + move folder)**:
 
        After retrospective.md is written, run `openspec archive -y`
-       (or invoke `/opsx:archive`). This:
+       (or invoke the `openspec-archive-change` skill). This:
        - syncs delta specs from `openspec/changes/<name>/specs/`
          into `openspec/specs/<capability>/spec.md`
        - moves the change folder to
