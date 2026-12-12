@@ -12,7 +12,7 @@
 - [story/05-script-samples.md](story/05-script-samples.md) — 关键场景剧本样章（含第一章阿九案玩法样张）
 - [story/06-narrative-systems.md](story/06-narrative-systems.md) — 归剑侦探玩法、剑案结构、剑记/剑斗/数据模型
 - [story/07-glossary.md](story/07-glossary.md) — 术语、人名、地名、年表
-- [story/08-sword-cases.md](story/08-sword-cases.md) — 15 个剑案总表（线索、矛盾、遗言、读招、剑记）
+- [story/08-sword-cases.md](story/08-sword-cases.md) — 12 个剑案总表与一案一卡（主伪/贵便宜/定夺/剑记/剑斗/归处）
 
 ## 原则
 
